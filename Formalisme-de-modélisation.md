@@ -1,5 +1,4 @@
 # **Diagramme de composants UML**
-
 Le diagramme de composants est un diagramme structurel, c’est-à-dire qu’il offre une représentation fixe d’un système. Il ne rend pas directement compte de son évolution dans le temps (sauf à réaliser plusieurs versions des diagrammes au cours du temps). 
 
 Les différents composants héritent du même concept de classe : ils partagent donc une structure et des comportements communs. Ainsi, chaque composant a besoin pour fonctionner d'une ou plusieurs interface(s) (requise(s) ou fournie(s)), et chaque interface appartient à un ou plusieurs composant(s).
@@ -39,4 +38,9 @@ _GAM_SIH a besoin des informations contenues dans le planning de téléconsultat
 Lorsque l’on considère le data work, un acteur peut parfois se comporter comme un composant, par exemple lorsqu’une infirmière saisie manuellement des informations dans le dossier médical de l’EHPAD. Dans ce cas, nous lui attachons une interface pour la relier à l’interface d’un autre composant.
 
 ![image](https://user-images.githubusercontent.com/113722213/193250803-7f1fb381-0fa7-4433-831c-a3936de9d995.png)
+
+# **Modélisation des écologies d'artéfacts**
+Pour faire figurer l'organisation d'appartenance d'une écologie d'artéfacts (incluant acteurs, hardware, software, etc.) nous utilisons la notation des packages. 
+Ici, Planning_TC appartient au logiciel Telecons (Telecons), et GAM_SIH et la secrétaire appartiennent à l’hôpital (SIH).
+![image](https://user-images.githubusercontent.com/113722213/193253228-eaf8418d-963b-4484-a29f-b544e417d189.png)
 
