@@ -30,6 +30,7 @@ Le composant Order requiert les interfaces Person, Invoice, et OrderableItem pou
 
 ![image](https://user-images.githubusercontent.com/113722213/193249470-5512e2d3-1ed2-44dc-9e3b-661ffb99b1f8.png)
 
+# **Modélisation du data work**
 Nous proposons donc d’adapter la représentation des interfaces fournies et requises pour montrer les contributions humaines dans les échanges d’information entre composants. Ainsi, lorsqu’un échange d’information entre deux composants fait intervenir du data work, celui-ci est schématisé par : un premier composant relié par son interface via une relation de dépendance à un acteur humain, lui-même relié au second artéfact par son interface opposée via une relation de dépendance opposée.
 
 ![image](https://user-images.githubusercontent.com/113722213/193250697-48ab9af0-c809-45ed-b318-51e787b72286.png)
