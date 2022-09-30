@@ -44,3 +44,12 @@ Pour faire figurer l'organisation d'appartenance d'une écologie d'artéfacts (i
 Ici, Planning_TC appartient au logiciel Telecons (Telecons), et GAM_SIH et la secrétaire appartiennent à l’hôpital (SIH).
 ![image](https://user-images.githubusercontent.com/113722213/193253228-eaf8418d-963b-4484-a29f-b544e417d189.png)
 
+# **Modélisation des contraintes technico-réglementaires**
+Sur le modèle de l’appartenance des artéfacts à une écologie, nous proposons d’utiliser la notation du package pour représenter les contraintes technico-réglementaires. 
+
+En l’état leur modélisation apporte peu d’information et doit être complétée par un descriptif associé à l’identifiant choisi comme nom de package. Pourtant, les faire figurer présente deux avantages : 
+* les modéliser agit comme un rappel pour les concepteurs, développeurs, et décideurs. Ils savent qu’ils doivent être particulièrement attentifs au choix ou au développement du composant concerné, puisqu’il est soumis à des contraintes particulières ;
+* en fonction des composants (ou groupes de composants), des cadres réglementaires différents peuvent s’appliquer. 
+
+![image](https://user-images.githubusercontent.com/113722213/193254702-c41d531d-3a50-4b7f-bbda-ecbdd0ab61a7.png)
+
